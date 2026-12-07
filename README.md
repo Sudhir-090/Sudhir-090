@@ -1,6 +1,7 @@
 # About_me
 
-# Hi, I'm Sudhir 👋
+<img width="800" height="160" alt="sudhir" src="https://github.com/user-attachments/assets/4af81034-e112-4b22-bc94-bd9d82efc8cc" />
+
 
 I'm a first-year B.E. CSE student at Saveetha Engineering College, India.
 
